@@ -15,6 +15,19 @@ A production-ready starter template for building **desktop + mobile apps** from 
 - Typed environment validation with zod
 - Built-in scripts for local dev and packaging
 
+## Included Example: Todo Workspace
+
+The default example app is a real Todo List implementation, designed to demonstrate starter capabilities:
+
+- Task CRUD (add, toggle, delete, clear completed)
+- Filtering (all, active, done)
+- Stats dashboard (total, active, done)
+- Local persistence via `localStorage`
+- Runtime awareness (`web` vs `tauri`)
+- Frontend-to-Rust command invocation (`platform_info`)
+
+This gives users an immediate hands-on experience instead of a placeholder counter app.
+
 ## Platform Targets
 
 - Desktop: macOS (`dmg`, `app`), Windows (`msi`), Linux (`appimage`, `deb`)
