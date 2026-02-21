@@ -1,5 +1,8 @@
 # GlideKit
 
+[![CI](https://github.com/royisme/glidekit/actions/workflows/ci.yml/badge.svg)](https://github.com/royisme/glidekit/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+
 A production-ready starter template for building **desktop + mobile apps** from one codebase.
 
 **Tech stack:** Tauri v2, Rust, Vite, React, TypeScript, zod, pnpm workspace.
@@ -14,13 +17,8 @@ A production-ready starter template for building **desktop + mobile apps** from 
 
 ## Platform Targets
 
-- Desktop
-  - macOS (`dmg`, `app`)
-  - Windows (`msi`)
-  - Linux (`appimage`, `deb`)
-- Mobile
-  - Android
-  - iOS
+- Desktop: macOS (`dmg`, `app`), Windows (`msi`), Linux (`appimage`, `deb`)
+- Mobile: Android, iOS
 
 ## Quick Start
 
@@ -30,9 +28,8 @@ A production-ready starter template for building **desktop + mobile apps** from 
 - pnpm 10+
 - Rust stable
 - Tauri system dependencies for your OS
-- For mobile:
-  - Android Studio + SDK/NDK + Java
-  - Xcode + CocoaPods
+- Android Studio + SDK/NDK + Java (for Android)
+- Xcode + CocoaPods (for iOS)
 
 ### 2. Install
 
@@ -40,13 +37,13 @@ A production-ready starter template for building **desktop + mobile apps** from 
 pnpm install
 ```
 
-### 3. Run web/dev frontend
+### 3. Run frontend dev server
 
 ```bash
 pnpm dev
 ```
 
-### 4. Validate
+### 4. Validate locally
 
 ```bash
 pnpm lint
@@ -74,6 +71,14 @@ pnpm ios:dev
 pnpm ios:build
 ```
 
+## CI
+
+GitHub Actions runs on every push and pull request to `main`:
+- Web quality: lint + typecheck + build
+- Rust check: `cargo check` for `apps/desktop/src-tauri`
+
+Workflow file: `.github/workflows/ci.yml`.
+
 ## Project Structure
 
 ```txt
@@ -83,9 +88,14 @@ glidekit/
       src/
       src-tauri/
   docs/
+  .github/workflows/
   package.json
   pnpm-workspace.yaml
 ```
+
+## Contributing
+
+See `CONTRIBUTING.md`.
 
 ## Search Keywords
 
