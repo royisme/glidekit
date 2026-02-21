@@ -1,0 +1,18 @@
+.works/
+node_modules/
+.pnpm-store/
+pnpm-lock.yaml
+
+# app artifacts
+apps/*/node_modules/
+apps/*/dist/
+apps/*/.vite/
+apps/*/.env.local
+apps/*/.env.*.local
+
+# tauri/rust artifacts
+apps/*/src-tauri/target/
+apps/*/src-tauri/gen/
+
+# macOS
+.DS_Store

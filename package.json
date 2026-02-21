@@ -1,0 +1,23 @@
+{
+  "name": "glidekit",
+  "private": true,
+  "packageManager": "pnpm@10.28.1",
+  "scripts": {
+    "dev": "pnpm --filter @glidekit/desktop dev",
+    "build": "pnpm --filter @glidekit/desktop build",
+    "lint": "pnpm --filter @glidekit/desktop lint",
+    "typecheck": "pnpm --filter @glidekit/desktop typecheck",
+    "tauri:dev": "pnpm --filter @glidekit/desktop tauri dev",
+    "tauri:build": "pnpm --filter @glidekit/desktop tauri build",
+    "android:init": "pnpm --filter @glidekit/desktop tauri android init",
+    "android:dev": "pnpm --filter @glidekit/desktop tauri android dev",
+    "android:build": "pnpm --filter @glidekit/desktop tauri android build",
+    "ios:init": "pnpm --filter @glidekit/desktop tauri ios init",
+    "ios:dev": "pnpm --filter @glidekit/desktop tauri ios dev",
+    "ios:build": "pnpm --filter @glidekit/desktop tauri ios build",
+    "check:rust": "cd apps/desktop/src-tauri && cargo check"
+  },
+  "devDependencies": {
+    "prettier": "^3.6.2"
+  }
+}

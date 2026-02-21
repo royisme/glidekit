@@ -1,0 +1,60 @@
+:root {
+  font-family: 'SF Pro Text', 'Segoe UI', sans-serif;
+  line-height: 1.5;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(120deg, #f4f7ff 0%, #f5fff7 100%);
+  color: #111827;
+}
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 48px 20px;
+}
+
+.subtitle,
+.meta {
+  margin: 6px 0;
+  color: #374151;
+}
+
+.panel {
+  margin-top: 24px;
+  display: grid;
+  gap: 10px;
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+}
+
+input {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 10px;
+  font: inherit;
+}
+
+button {
+  width: fit-content;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  font: inherit;
+  cursor: pointer;
+  background: #0f766e;
+  color: #ffffff;
+}
+
+pre {
+  margin: 0;
+  border-radius: 8px;
+  background: #0b1020;
+  color: #d1d5db;
+  padding: 12px;
+  overflow: auto;
+}
